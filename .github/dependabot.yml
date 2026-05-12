@@ -1,0 +1,36 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Europe/Paris"
+    open-pull-requests-limit: 10
+    labels:
+      - "dependencies"
+      - "security"
+    commit-message:
+      prefix: "deps"
+      include: "scope"
+    groups:
+      major-dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - "major"
+      minor-dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+      patch-dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - "patch"
+    ignore:
+      - dependency-name: "@midival/*"
+        update-types: ["version-update:semver-major"]
+    versioning-strategy: increase

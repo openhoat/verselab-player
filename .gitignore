@@ -1,0 +1,11 @@
+.idea/
+.claude/
+.clinerules/
+.opencode/
+node_modules/
+
+/.songs
+/dist/
+/etc/resources/patterns
+
+.envrc
