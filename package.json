@@ -41,7 +41,7 @@
     "terminal-kit": "3.1.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.4.16",
+    "@biomejs/biome": "2.5.1",
     "@types/node": "22.19.19",
     "json-schema-to-typescript": "15.0.4",
     "tsx": "4.22.4",
